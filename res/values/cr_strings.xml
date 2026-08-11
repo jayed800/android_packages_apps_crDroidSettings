@@ -153,6 +153,14 @@ A small donation helps keep this project alive and improving. You can dismiss th
     <string name="status_bar_icons_category_title">Icons</string>
     <string name="status_bar_battery_category_title">Battery customizations</string>
 
+    <!-- Status bar icon order -->
+    <string name="status_bar_icon_order_title">Icon order</string>
+    <string name="status_bar_icon_order_summary">Use legacy status bar icon order</string>
+
+    <!-- Cutout progress -->
+    <string name="cutout_progress_title">Cutout progress</string>
+    <string name="cutout_progress_summary">Display a progress bar in the camera cutout</string>
+
     <!-- Gestures -->
     <string name="gestures_title">Gestures</string>
 
@@ -1676,7 +1684,6 @@ A small donation helps keep this project alive and improving. You can dismiss th
     <string name="qs_volume_slider_category">Volume slider</string>
     <string name="qs_volume_slider_style_title">Volume slider style</string>
     <string name="qs_volume_slider_style_summary">Change the style of the volume slider</string>
-    <string name="qs_show_volume_slider_title">Show volume slider</string>
     <string name="qs_show_volume_slider_summary">Show the volume slider in the quick settings panel</string>
     <string name="qs_volume_slider_shape_title">Volume slider shape</string>
     <string name="qs_volume_slider_shape_summary">Change the shape of the volume slider</string>
@@ -1754,4 +1761,16 @@ A small donation helps keep this project alive and improving. You can dismiss th
     <string name="dynamic_island_lyrics_summary">Show lyrics for supported apps in a card below the music card in the island</string>
     <string name="screenshot_hide_statusbar_title">Hide status bar</string>
 <string name="screenshot_hide_statusbar_summary">Hide status bar on screenshots</string>
+
+    <!-- Reality Display Engine -->
+    <string name="display_engine_category">Display engine</string>
+    <string name="display_engine_mode_title">Reality display engine</string>
+    <string name="x_reality_engine_mode_title">X-Reality engine</string>
+    <string name="vivid_engine_mode_title">Vivid display</string>
+    <string name="triluminous_engine_mode_title">Triluminous display</string>
+    <string name="natural_engine_mode_title">Natural display</string>
+    <string name="cinema_engine_mode_title">Cinema display</string>
+    <string name="reading_engine_mode_title">Comfort display (Reading mode)</string>
+    <string name="display_engine_default">Default</string>
+    <string name="display_engine_mode_footer_text">Inspired by Sony\'s Bravia/X-Reality engine, the Display Engine features Vivid mode for enhanced brightness and color saturation, X-Reality mode for improved detail and color accuracy, and Triluminous mode for a wider color range.</string>
 </resources>

@@ -1757,6 +1757,10 @@ A small donation helps keep this project alive and improving. You can dismiss th
     <string name="dynamic_island_stopwatch_summary">Show stopwatch progress and controls in the island</string>
     <string name="dynamic_island_live_scores_title">Live scores</string>
     <string name="dynamic_island_live_scores_summary">Show live scores for sports in the island for apps that give live score notification.</string>
+    <string name="dynamic_island_charging_title">Charging</string>
+    <string name="dynamic_island_charging_summary">Show a charging pill with battery percentage and a charging animation in the island</string>
+    <string name="dynamic_island_calls_title">Calls</string>
+    <string name="dynamic_island_calls_summary">Show active calls with caller info and call duration in the island</string>
     <string name="dynamic_island_lyrics_title">Show lyrics</string>
     <string name="dynamic_island_lyrics_summary">Show lyrics for supported apps in a card below the music card in the island</string>
     <string name="screenshot_hide_statusbar_title">Hide status bar</string>

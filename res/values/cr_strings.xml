@@ -157,10 +157,6 @@ A small donation helps keep this project alive and improving. You can dismiss th
     <string name="status_bar_icon_order_title">Icon order</string>
     <string name="status_bar_icon_order_summary">Use legacy status bar icon order</string>
 
-    <!-- Cutout progress -->
-    <string name="cutout_progress_title">Cutout progress</string>
-    <string name="cutout_progress_summary">Display a progress bar in the camera cutout</string>
-
     <!-- Gestures -->
     <string name="gestures_title">Gestures</string>
 
@@ -1006,9 +1002,6 @@ A small donation helps keep this project alive and improving. You can dismiss th
     <string name="qqs_rows_portrait_title">Quick QS Rows (portrait)</string>
     <string name="qqs_rows_landscape_title">Quick QS Rows (landscape)</string>
 
-    <!-- Statusbar Clock background chip -->
-    <string name="statusbar_clock_chip_title">Clock background chip</string>
-    <string name="statusbar_clock_chip_summary">Select custom background chip behind clock</string>
     <string name="solid_accent">Solid color accent</string>
     <string name="outline">Outline</string>
     <string name="solid_accent_gradient">Solid color accent gradient</string>
@@ -1724,9 +1717,6 @@ A small donation helps keep this project alive and improving. You can dismiss th
     <string name="hide_status_bar_in_screenshot_title">Hide status bar in screenshots</string>
     <string name="hide_status_bar_in_screenshot_summary">Crop the status bar area out of full screenshots</string>
 
-    <!-- Statusbar lyric -->
-    <string name="status_bar_lyric_title">Status bar lyric</string>
-    <string name="status_bar_lyric_summary">Show lyric in status bar (need app support)</string>
     <string name="status_bar_show_lyric_title">Enable status bar lyric</string>
     <string name="status_bar_lyric_options_title">Options</string>
     <string name="disguise_props_for_music_app_title">Disguise device for music apps</string>
